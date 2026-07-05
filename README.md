@@ -28,19 +28,21 @@
 
 ## 项目结构
 
+```
 Renewable-energy-analysis-using-SQL-and-python/
 │
-├── data_clean/ # 数据清洗模块
-│ ├── python_data_clean.ipynb # 数据清洗代码 Jupyter Notebook
-│ └── cleaned_data.csv # 清洗后的数据
+├── data_clean/                          # 数据清洗模块
+│   ├── python_data_clean.ipynb          # 数据清洗代码 Jupyter Notebook
+│   └── cleaned_data.csv                 # 清洗后的数据
 │
-├── data_analysis/ # 数据分析模块
-│ ├── sql_data_analysis.sql # 所有 SQL 分析查询代码
-│ ├── results/ # SQL查询结果（表格）
-│ └── visual/ # 可视化图表
+├── data_analysis/                       # 数据分析模块
+│   ├── sql_data_analysis.sql            # 所有 SQL 分析查询代码
+│   ├── results/                         # SQL查询结果（表格）
+│   └── visual/                          # 可视化图表
 │
-├── energy_dataset_.csv # 原始数据（Kaggle下载）
-└── README.md # 项目说明文档
+├── energy_dataset_.csv                  # 原始数据（Kaggle下载）
+└── README.md                            # 项目说明文档
+```
 
 ---
 
